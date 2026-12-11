@@ -1,0 +1,48 @@
+# Codex 공용 설정 (개인 PC 경로·MCP node_repl·notify 항목은 Codex 앱이 자동 생성하므로 제외)
+model = "gpt-6.2-astra"
+model_reasoning_effort = "high"
+service_tier = "priority"
+
+[plugins."codex-app-tools@openai-bundled"]
+enabled = true
+
+[plugins."browser@openai-bundled"]
+enabled = true
+
+[plugins."unified-computer-use@openai-bundled"]
+enabled = true
+
+[plugins."chrome@openai-bundled"]
+enabled = true
+
+[plugins."visualize@openai-bundled"]
+enabled = true
+
+[plugins."computer-use@openai-bundled"]
+enabled = true
+
+[plugins."documents@openai-primary-runtime"]
+enabled = true
+
+[plugins."pdf@openai-primary-runtime"]
+enabled = true
+
+[plugins."spreadsheets@openai-primary-runtime"]
+enabled = true
+
+[plugins."presentations@openai-primary-runtime"]
+enabled = true
+
+[plugins."template-creator@openai-primary-runtime"]
+enabled = true
+
+[plugins."plan@openai-bundled"]
+enabled = true
+
+[windows]
+sandbox = "elevated"
+
+[desktop]
+appearanceTheme = "dark"
+keepRemoteControlAwakeWhilePluggedIn = true
+conversationDetailMode = "STEPS_COMMANDS"

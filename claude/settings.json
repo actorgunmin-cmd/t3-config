@@ -1,0 +1,25 @@
+{
+  "enabledPlugins": {
+    "claude-mem@thedotmack": true,
+    "egm@egm": true,
+    "claude-code-setup@anthropic-plugin-directory": true
+  },
+  "extraKnownMarketplaces": {
+    "thedotmack": {
+      "source": {
+        "source": "github",
+        "repo": "thedotmack/claude-mem"
+      }
+    },
+    "egm": {
+      "source": {
+        "source": "github",
+        "repo": "google/elephant-goldfish-model"
+      }
+    }
+  },
+  "autoUpdatesChannel": "latest",
+  "skipWorkflowUsageWarning": true,
+  "inputNeededNotifEnabled": false,
+  "agentPushNotifEnabled": true
+}
